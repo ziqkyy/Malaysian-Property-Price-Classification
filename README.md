@@ -90,8 +90,3 @@ Attributes ranked with **Information Gain** (`InfoGainAttributeEval` + `Ranker`)
 | **Data Source** | Kaggle |
 
 ---
-
-## 👤 Author
-
-**Muhamad Haziq Iqmal bin Mohd Izani** (group project, CDCS2305C2)<br>
-Universiti Teknologi MARA (UiTM)
