@@ -11,6 +11,8 @@
     <img src="https://img.shields.io/badge/Data%20Mining-1565C0?style=for-the-badge" alt="Data Mining" />
     <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
   </p>
+
+  <img src="screenshots/accuracy-comparison.png" width="650" alt="J48 accuracy before (processed) and after (reduced) attribute reduction" />
 </div>
 
 ---
@@ -61,21 +63,20 @@ Attributes ranked with **Information Gain** (`InfoGainAttributeEval` + `Ranker`)
 | 70 : 30 percentage split | 73.00% | 64.58% |
 | 80 : 20 percentage split | 74.63% | 65.25% |
 
-```mermaid
-xychart-beta
-    title "J48 accuracy (%): processed vs reduced dataset"
-    x-axis ["10-fold CV", "20-fold CV", "70:30 split", "80:20 split"]
-    y-axis "Accuracy (%)" 55 --> 80
-    line [74.93, 76.73, 73.00, 74.63]
-    line [69.08, 66.00, 64.58, 65.25]
-```
-*Top line: processed dataset · bottom line: reduced dataset.*
 
 **Findings**
 - The **processed dataset** reached the best accuracy, **76.73%** with 20-fold cross-validation. On the reduced dataset, 10-fold cross-validation scored best (69.08%).
 - Removing attributes made the model smaller and faster, but cost accuracy at every setting. The attributes taken out still carried useful information.
 - **Developer**, **Address** and **Facilities** carry the most information, so a property's type depends heavily on who built it and where it is.
 - Condominium, Apartment and Service Residence (most of the data) are classified best. Rare classes such as Duplex and Townhouse Condo have too few examples to learn.
+
+---
+
+## 🖼️ Gallery
+
+- **Information Gain attribute ranking (WEKA):** <br> <img src="screenshots/information-gain-ranking.png" width="650" />
+- **J48 result, 10-fold cross-validation (reduced dataset):** <br> <img src="screenshots/j48-10-fold-cv.png" width="700" />
+- **Dataset after preparation and reduction:** <br> <img src="screenshots/reduced-dataset.png" width="700" />
 
 ---
 
